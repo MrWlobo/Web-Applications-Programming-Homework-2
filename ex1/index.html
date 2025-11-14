@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz Multi-Step</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="container">
+        <form id="multiStepForm">
+            <div class="progress-bar">
+                <div class="step active" data-step="1">1</div>
+                <div class="step" data-step="2">2</div>
+                <div class="step" data-step="3">3</div>
+                <div class="step" data-step="4">4</div>
+            </div>
+
+            <div class="form-step active" id="step-1">
+                <h3>Podaj swoje imię</h3>
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Imię" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="surname" name="surname" placeholder="Nazwisko" required>
+                </div>
+                <div class="buttons">
+                    <button type="button" class="btn-next">Next</button>
+                </div>
+            </div>
+
+            <div class="form-step" id="step-2">
+                <h3>Dane kontaktowe</h3>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Podaj numer telefonu" pattern="[0-9]{9}" required>
+                </div>
+                <div class="buttons">
+                    <button type="button" class="btn-prev">Previous</button>
+                    <button type="button" class="btn-next">Next</button>
+                </div>
+            </div>
+
+            <div class="form-step" id="step-3">
+                <h3>Hasło i data urodzenia</h3>
+                <div class="form-group">
+                    <input type="password" id="password" name="password" placeholder="Podaj hasło" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" id="dob" name="dob" placeholder="Data urodzenia" required>
+                </div>
+                <div class="buttons">
+                    <button type="button" class="btn-prev">Previous</button>
+                    <button type="button" class="btn-next">Next</button>
+                </div>
+            </div>
+
+            <div class="form-step" id="step-4">
+                <h3>Adres i PESEL</h3>
+                <div class="form-group">
+                    <input type="text" id="address" name="address" placeholder="Adres" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="pesel" name="pesel" placeholder="Podaj swój PESEL" pattern="[0-9]{11}" required>
+                </div>
+                <div class="buttons">
+                    <button type="button" class="btn-prev">Previous</button>
+                    <button type="submit" class="btn-submit">Submit</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
