@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gra Memory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gra Memory</h1>
+    </header>
+
+    <div id="config-screen" class="screen active">
+        <h2>Konfiguracja Gry</h2>
+        <label for="board-size">Wybierz rozmiar planszy:</label>
+        <select id="board-size">
+            <option value="4">4x4 (16 kart)</option>
+            <option value="6">6x6 (36 kart)</option>
+        </select>
+
+        <label for="card-type">Wybierz typ kart:</label>
+        <select id="card-type">
+            <option value="animals">Zwierzęta</option>
+            <option value="cars">Samochody</option>
+            <option value="flags">Flagi</option>
+        </select>
+
+        <button id="start-game-btn">Rozpocznij Grę</button>
+    </div>
+
+    <div id="game-screen" class="screen">
+        <div id="stats">
+            <p>Ruchy: <span id="moves-counter">0</span></p>
+            <p>Czas: <span id="time-counter">00:00</span></p>
+        </div>
+
+        <div id="game-board">
+            </div>
+
+        <button id="stop-game-btn" class="hidden">Stop Game</button>
+    </div>
+
+    <div id="score-screen" class="screen">
+        <h2>Gra Zakończona!</h2>
+        <p>Twój wynik: Ruchy: <span id="final-moves"></span>, Czas: <span id="final-time"></span></p>
+
+        <div id="nickname-input-container">
+            <label for="nickname">Twój Nick:</label>
+            <input type="text" id="nickname" maxlength="10" placeholder="Wprowadź swój nick">
+            <button id="save-score-btn">Zapisz Wynik</button>
+        </div>
+
+        <h3>Lista Rankingowa (Top 10)</h3>
+        <table id="highscore-table">
+            <thead>
+                <tr><th>Lp.</th><th>Nick</th><th>Ruchy</th><th>Czas</th></tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+        <button onclick="window.location.reload()">Zagraj Ponownie</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
