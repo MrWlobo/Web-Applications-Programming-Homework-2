@@ -1,0 +1,127 @@
+body { 
+    font-family: sans-serif; 
+    margin: 20px; 
+    background-color: #f4f4f4; 
+}
+.container { 
+    max-width: 1200px; 
+    margin: auto; 
+    background-color: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+h1 { 
+    color: #333; 
+    border-bottom: 2px solid #eee; 
+    padding-bottom: 10px; 
+}
+.loading { 
+    text-align: center; 
+    padding: 20px; 
+    font-size: 1.2em; 
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+    table-layout: fixed; 
+}
+th, td { 
+    padding: 12px 10px; 
+    text-align: left; 
+    border-bottom: 1px solid #ddd; 
+    word-wrap: break-word; 
+}
+
+th { 
+    background-color: #007bff; 
+    color: white; 
+    cursor: pointer; 
+    user-select: none; 
+}
+th.sortable:hover { 
+    background-color: #0056b3; 
+}
+.sort-indicator { 
+    margin-left: 5px; 
+    font-size: 0.8em; 
+}
+
+.filter-row td { 
+    padding: 5px 10px; 
+    border-bottom: 2px solid #007bff; 
+}
+.filter-input { 
+    width: 100%; 
+    padding: 6px; 
+    box-sizing: border-box; 
+    border: 1px solid #ccc; 
+    border-radius: 3px; 
+}
+
+.subregion-row { 
+    background-color: #e9ecef; 
+    font-weight: bold; 
+    cursor: pointer; 
+}
+.subregion-row:hover { 
+    background-color: #dee2e6; 
+}
+.subregion-row .toggle { 
+    margin-right: 5px; 
+    display: inline-block; 
+    width: 10px; 
+}
+
+.expanded-content td { 
+    padding: 0 !important; 
+    border-bottom: none !important; 
+}
+.expanded-table { 
+    background-color: #f8f9fa; 
+    margin: 0; 
+    width: 100%; 
+    border-left: 3px solid #007bff; 
+}
+.expanded-table th { 
+    background-color: #6c757d; 
+    padding: 8px 10px; 
+    font-size: 0.9em; 
+}
+.expanded-table td { 
+    border-bottom: 1px dotted #ccc; 
+    padding: 8px 10px; 
+}
+
+.pagination-controls { 
+    margin-top: 20px; 
+    display: flex; 
+    justify-content: center; 
+    gap: 10px; 
+}
+.pagination-controls button { 
+    padding: 8px 12px; 
+    border: none; 
+    background-color: #28a745; 
+    color: white; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    transition: background-color 0.2s; 
+}
+.pagination-controls button:disabled { 
+    background-color: #ccc; 
+    cursor: not-allowed; 
+}
+
+.columns-select { 
+    margin-bottom: 15px; 
+    padding: 15px; 
+    border: 1px dashed #007bff; 
+    border-radius: 5px; 
+}
+.columns-select label { 
+    margin-right: 15px; 
+    font-weight: bold; 
+}
